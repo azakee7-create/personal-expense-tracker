@@ -1,5 +1,5 @@
 # Personal Expense Tracker
-
+[![Continuous Integration](https://github.com/azakee7-create/personal-expense-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/azakee7-create/personal-expense-tracker/actions/workflows/ci.yml)
 An interactive personal finance application built with Python,
 Streamlit, SQLite, Pandas, and Plotly. The application allows
 users to track expenses, manage monthly budgets, and visualize

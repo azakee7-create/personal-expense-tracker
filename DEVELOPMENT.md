@@ -132,3 +132,28 @@ Temporary databases isolate automated tests from application data.
 - User authentication.
 - Cloud-hosted deployment.
 - Automated integration testing.
+## 11. Continuous Integration
+
+GitHub Actions was configured to automatically validate the
+application on pushes and pull requests targeting the main branch.
+
+The workflow performs:
+
+- Repository checkout.
+- Python environment configuration.
+- Dependency installation.
+- Python syntax validation.
+- Execution of all 26 automated tests.
+
+The workflow uses an Ubuntu runner to provide cross-platform
+validation outside the local Windows development environment.
+
+### Workflow Maintenance
+
+The initial workflow produced a Node.js 20 deprecation warning.
+
+The checkout and setup-python actions were updated to versions
+supporting Node.js 24 to address the warning.
+
+A dynamic CI status badge was added to the README to make
+workflow results publicly visible.
